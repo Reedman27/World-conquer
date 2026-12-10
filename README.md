@@ -38,6 +38,17 @@ Python, and two browser versions you open straight from disk.
 - Fog of war: rivals you haven't spied on show only fuzzy estimates of their
   strength
 
+**Politics and research**
+- 32 countries, each with a leader, an approval rating and a government:
+  democracy, communism, fascism, monarchism or neutral
+- Ideology support shifts over time, and decision events (political crises and
+  more) make you pick how to respond
+- Civil wars: an unstable country torn between ideologies can split, with
+  rebels taking half its provinces and part of its army
+- An 11-technology research tree: research institutes, industrialization,
+  better infantry, navy and air units, fortifications, cyber warfare, radar,
+  and a nuclear program leading to ICBMs
+
 **Game setup**
 - Easy, normal and hard difficulty
 - A configurable turn limit
