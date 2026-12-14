@@ -508,13 +508,13 @@ let nukeCap = nukeCapFor(MAX_TURNS);
 const ECONOMIC_VICTORY_RESOURCES = 700;
 const OFFENSIVE_POWER_K = 1.5;   // continental offensive: power per front = K/sqrt(fronts), clamped
 const OFFENSIVE_POWER_MIN = 0.35;
-const AI_ATTACK_CHANCE = 0.2; 
+const AI_ATTACK_CHANCE = 0.2;   // chance an AI that picked a target actually attacks (x difficulty aggression)
 const AI_OVERSEAS_PENALTY = 80;
 const AI_GRACE_TURNS = 3;       // AIs leave the player alone for the first turns of a game
 const LAST_STAND_BONUS = 1.25;  // defence multiplier for a nation down to its last territory
 const GOV_CHANGE_COST = 40;
 const GOV_CHANGE_STABILITY = 15;
-const INCOME_TAPER = 400;   // compounding income slows as treasury grows: rate = 8% / (1 + res/INCOME_TAPER)  // chance an AI that picked a target actually attacks (x difficulty aggression)
+const INCOME_TAPER = 400;   // compounding income slows as treasury grows: rate = 8% / (1 + res/INCOME_TAPER)
 const ECON_STREAK_NEEDED = 3;
 const ALLIANCE_DOMINANCE_PCT = 0.60;
 const ALLIANCE_STREAK_NEEDED = 3;
