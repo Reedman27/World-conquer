@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+worldconqueror_save.json
+worldconqueror_save.json.tmp
+uno-save.txt
