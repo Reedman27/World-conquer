@@ -96,7 +96,8 @@ python3 world_conqueror.py
 
 Pick an objective, a difficulty and a turn limit, then choose your country by
 name or abbreviation (`list` shows them again). If a save file is found, you're
-asked whether to load it or start a new game. Saves from before the December
+asked whether to load it or start a new game. A loaded game carries on in the
+same turn, without paying its income twice. Saves from before the December
 2026 update can't be loaded.
 
 **Browser versions.** Download or clone the repository and open either `.html`

@@ -772,6 +772,7 @@ class Game:
         self.countries = {}
         self.player = None
         self.turn = 1
+        self.resumed = False     # True until the first turn after loading a save has started
         self.max_turns = MAX_TURNS
         self.nuke_cap = nuke_cap_for(MAX_TURNS)
         self.difficulty = "normal"
@@ -2016,6 +2017,7 @@ class Game:
         self.announced = set(data.get("announced", []))
         self.history = [tuple(x) for x in data.get("history", [])]
         self.event_cooldowns = data.get("event_cooldowns", {})
+        self.resumed = True
         print(c(f"Game loaded from {filename}. Welcome back, leader of {self.player.name}.", Col.GREEN))
         return True
 
@@ -2191,6 +2193,10 @@ class Game:
     def begin_turn(self):
         print(c(f"\n{'═' * 26} Turn {self.turn} / {self.max_turns} {'═' * 26}", Col.BOLD, Col.CYAN))
         self.status()
+        if self.resumed:
+            # Every save is made after this turn's income and events, so loading must not repeat them.
+            self.resumed = False
+            return
         income, upkeep, rp_gain = self.player.collect_income()
         self.notify.push("\U0001F4B0 Treasury Report", [
             f"Income:   +{income} resources",
